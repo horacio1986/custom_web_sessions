@@ -1,6 +1,6 @@
 {
     'name': 'Custom Web Sessions',
-    'version': '1.0',
+    'version': '20.0.1.0.0',
     'depends': [
         'web',
         'web_enterprise',
